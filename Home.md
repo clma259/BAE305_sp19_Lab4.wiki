@@ -1,8 +1,12 @@
-# Lab 4
+# Lab 4 - Op Amps
 
 # By: Whitney Phelps, Cameron Magolan, & Katie Ricciardi
 
 # Summary
+Lab four was dedicated to learning how to use Op Amps and signal conditioning circuits. We were to physically construct three unique Op Amps, unity gain, moderate gain, and high gain inverting op amps, and discover the performance limitations of each. After each circuit was construction, we were to collect voltage "out" and voltage "in" data for a positive and negative voltage supply. This data was then compiled and graphed to visually see inflection points and saturation points. 
+
+The professor and TA constructed a voltage follower, integrating op amp and differentiating op amp for the class to observe. 
+
 Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
 
