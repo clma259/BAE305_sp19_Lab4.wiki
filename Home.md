@@ -30,7 +30,8 @@ I am now including an image as an example:
 How did you test the system to get your results
 
 # Test Results
-![](https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.20%20PM.png)
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab3/blob/master/Lab3p1.PNG" align="right" height="300"  ></a>
+<a href="url"><img src=https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.20%20PM.png" height="300"  ></a>
 ![](https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.37%20PM.png)
 ![](https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.55%20PM.png)
 ![](https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.24.06%20PM.png)
