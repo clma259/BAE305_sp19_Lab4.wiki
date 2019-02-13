@@ -30,12 +30,12 @@ I am now including an image as an example:
 How did you test the system to get your results
 
 # Test Results
-circuit 1 data https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.20%20PM.png
-circuit 1 graph https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.37%20PM.png
-circuit 2 data https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.55%20PM.png
-circuit 2 graph https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.24.06%20PM.png
-circuit 3 data https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.24.23%20PM.png
-circuit 3 graph
+![](https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.20%20PM.png)
+![](https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.37%20PM.png)
+![](https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.55%20PM.png)
+![](https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.24.06%20PM.png)
+![](https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.24.23%20PM.png)
+![](https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.24.31%20PM.png)
 
 # Discussion
 This lab taught us the importance of wiring to the correct pins on the inverter and potentiometers. 
