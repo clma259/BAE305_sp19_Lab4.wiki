@@ -22,7 +22,9 @@ I am now including an image as an example:
 ![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+1. Breadboard
+2. Fluke Multimeter (#89)
+3. DC Power Supply Model 1301A  
 
 # Test Procedures
 How did you test the system to get your results
