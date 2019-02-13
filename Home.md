@@ -24,7 +24,8 @@ I am now including an image as an example:
 # Test Equipment
 1. Breadboard
 2. Fluke Multimeter (#87)
-3. DC Power Supply Model 1301A  
+3. DC Power Supply Model 1301A 
+4. Tektronix TDS 2012 
 
 # Test Procedures
 How did you test the system to get your results
