@@ -31,7 +31,7 @@ How did you test the system to get your results
 
 # Test Results
 circuit 1 data https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.20%20PM.png
-circuit 1 graph
+circuit 1 graph https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.37%20PM.png
 circuit 2 data
 circuit 2 graph
 circuit 3 data
