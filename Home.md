@@ -34,7 +34,7 @@ circuit 1 data https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20
 circuit 1 graph https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.37%20PM.png
 circuit 2 data https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.55%20PM.png
 circuit 2 graph https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.24.06%20PM.png
-circuit 3 data
+circuit 3 data https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.24.23%20PM.png
 circuit 3 graph
 
 # Discussion
