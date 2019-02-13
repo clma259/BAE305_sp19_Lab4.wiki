@@ -3,12 +3,11 @@
 # By: Whitney Phelps, Cameron Magolan, & Katie Ricciardi
 
 # Summary
-Lab four was dedicated to learning how to use Op Amps and signal conditioning circuits. We were to physically construct three unique Op Amps, unity gain, moderate gain, and high gain inverting op amps, and discover the performance limitations of each. After each circuit was construction, we were to collect voltage "out" and voltage "in" data for a positive and negative voltage supply. This data was then compiled and graphed to visually see inflection points and saturation points. 
+Lab four was dedicated to learning how to use Op Amps and signal conditioning circuits. We were to physically construct three unique Op Amps: unity gain, moderate gain, and high gain inverting op amps, and discover the performance limitations of each. After each circuit was construction, we were to collect voltage "out" and voltage "in" data for a positive and negative voltage supply. This data was then compiled and graphed to visually see inflection points and saturation points as compared to the circuit functioning with the ideal resistors. 
 
-The professor and TA constructed a voltage follower, integrating op amp and differentiating op amp for the class to observe. 
+Both the unity gain and moderate gain Op Amps functioned as expected. The saturation points were around a Vout of -12.75V for the positive voltage supply, and around a Vout of 14.1V for the negative voltage supply. The high gain Op Amp functioned much differently than the theoretical values likely due to a very low saturation point in the built circuit.
 
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+The professor and TA constructed a voltage follower, integrating op amp and differentiating op amp for the class to observe. These circuits performed as we expected. 
 
 # Materials
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
@@ -32,6 +31,8 @@ How did you test the system to get your results
 What are your results?
 
 # Discussion
+This lab taught us the importance of wiring to the correct pins on the inverter and potentiometers. 
+
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
 1.  Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
