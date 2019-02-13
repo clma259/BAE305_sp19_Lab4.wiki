@@ -23,7 +23,7 @@ I am now including an image as an example:
 
 # Test Equipment
 1. Breadboard
-2. Fluke Multimeter (#89)
+2. Fluke Multimeter (#87)
 3. DC Power Supply Model 1301A  
 
 # Test Procedures
