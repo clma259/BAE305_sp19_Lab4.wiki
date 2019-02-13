@@ -30,7 +30,12 @@ I am now including an image as an example:
 How did you test the system to get your results
 
 # Test Results
-What are your results?
+circuit 1 data https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.20%20PM.png
+circuit 1 graph
+circuit 2 data
+circuit 2 graph
+circuit 3 data
+circuit 3 graph
 
 # Discussion
 This lab taught us the importance of wiring to the correct pins on the inverter and potentiometers. 
@@ -41,4 +46,3 @@ Did you make any design decisions that had an impact on the results? How did the
 2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.
 3.  Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?
 4.  Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.
-
