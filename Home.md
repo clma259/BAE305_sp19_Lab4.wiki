@@ -30,7 +30,7 @@ The professor and TA constructed a voltage follower, integrating op amp and diff
 For Circuit 1 (right), we needed to build a unity gain inverting op amp circuit using (2) 68 kΩ resistors, a 10 kΩ potentiometer, and our 8 pin DIP Operating Amplifier Chip.  
 
 <a href="url"><img
-src="file:///C:/Users/wrph2/Downloads/C1%20(1).pdf" align="right" height="350"  ></a>
+src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/C1photo.JPG" align="right" height="350"  ></a>
 
 Note: the voltage divider (Vc) needs to be connected to the positive voltage supply on the Model 1301A Power Supply for the tests to run correctly. 
   
