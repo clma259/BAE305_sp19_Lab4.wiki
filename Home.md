@@ -39,7 +39,7 @@ src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/C1photo.JPG" align=
 Note: the voltage divider (Vc) needs to be connected to the positive voltage supply on the Model 1301A Power Supply for the tests to run correctly. 
 
 <a href="url"><img
-src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/C1photo.JPG" align="center" height="250"  ></a>
+src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/dcpowerlab4.JPG" align="center" height="250"  ></a>
   
 Then we collected Vo and Vi data for data points from 0 volts to the saturation point (around 12.7 V). To do this, we connected two Fluke Multimeters to our circuit by connecting one to the input voltage and the ground as the other was connected to the output voltage and grounded. 
 Note: as pictured, the alligator clamps on the Fluke Multimeter probes are much easier to collect data with then just the probes themselves. 
