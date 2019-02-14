@@ -79,7 +79,8 @@ Due to the amount of time consumed by Circuits 1-3, the professor and the TA con
 4. Tektronix TDS 2012 
 
 # Test Procedures
-How did you test the system to get your results
+We measured the voltage input by placing the two wires connected to the multimeter in parallel with the resistor. Another multimeter was placed in the circuit to measure the voltage output.
+
 
 # Test Results
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.20%20PM.png" align="center" height="450"  ></a>
