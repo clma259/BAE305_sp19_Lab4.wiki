@@ -10,7 +10,6 @@ Both the unity gain and moderate gain Op Amps functioned as expected. The satura
 The professor and TA constructed a voltage follower, integrating op amp and differentiating op amp for the class to observe. These circuits performed as we expected. 
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
