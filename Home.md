@@ -56,11 +56,16 @@ How did you test the system to get your results
   
 
 # Discussion
-This lab taught us the importance of wiring to the correct pins on the inverter and potentiometers. 
+This lab taught us the importance of wiring to the correct pins on the inverter and potentiometers. Before our wiring was correct, our inverter was not inverting nor was the voltage changing when we changed the potentiometer. 
 
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+**Q1.  Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.**
+Both the unity and moderate gain Op Amps performed as expected when compared to their theoretical values. The only difference being in that the actual circuits reached a saturation point which is depicted as either a red or blue highlighted cell in the results. The high gain Op Amp did not perform as expected based on its theoretical graph. This is likely due to the smaller resistance potentiometer, and the circuit reaching saturation very quickly. 
 
-1.  Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
-2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.
-3.  Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?
-4.  Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.
+**Q2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.** 
+The limit of Op Amp circuits with respect to maximum constructable closed loop gain is called the saturation point. In our findings, our voltage source was set to +/-15V, but the max output voltage(saturation) achieved was around 14.1V using a negative voltage supply. The positive voltage only produced a saturation of approximately -12.8V. 
+
+**Q3.  Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?**
+Based on the graphs for circuit one and circuit two, the Op Amps are symmetric while negated. Our data lies consistently along the theoretical linear line for both circuits. As for the third circuit, our data is symmetric and negated to itself, but not consistent along the theoretical voltage line. 
+
+**Q4.  Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.**
+Based on what we observed as a class, the integrating and differentiating circuits performed as expected. The most unique instance being when the differentiating circuit waves changed from having two sine waves, to the bottom wave becoming triangular. 
