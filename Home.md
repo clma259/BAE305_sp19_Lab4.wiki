@@ -35,17 +35,12 @@ src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/C1photo.JPG" align=
 Note: the voltage divider (Vc) needs to be connected to the positive voltage supply on the Model 1301A Power Supply for the tests to run correctly. 
   
 Then we collected Vo and Vi data for data points from 0 volts to the saturation point (around 12.7 V). We then did the same procedure, but switched the supply on the trim pot to the negative voltage supply to make our input voltage negative and output positive.   
-  
-
-<insert data>
-<insert graph>  
 
 ## 2. Circuit 2  
 For Circuit 2, we needed to reconstruct our first circuit to build a moderate gain inverting op amp circuit using (1) 150 kΩ resistor, (1) 8.2 kΩ resistor, (1) 330 kΩ resistor, while still using the 10 kΩ potentiometer and the 8 pin DIP Op Amp Chip to perform similar testing procedures. 
-<insert pic of circuit>  
-<insert data>
-<graph?>
-* Construction:  
+
+<a href="url"><img
+src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/C1photo.JPG" align="right" height="350"  ></a>  
 
 
 ## 3. Circuit 3  
