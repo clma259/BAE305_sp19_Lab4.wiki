@@ -20,17 +20,47 @@ The professor and TA constructed a voltage follower, integrating op amp and diff
   * (1) 1.5 MΩ   
 * Potentiometers:  
   * (1) 10 kΩ      
-  * (1) 1 kΩ    
-
+  * (1) 1 kΩ   
+* (1) - 8 pin DIP Operating Amplifier Chip
+* Multiple Jumper Wires
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+## 1. Circuit 1  
+ We were given the following diagram displaying the pinouts for the 8 pin DIP Operating Amplifier Chip we would use to guide us while building Circuit 1. 
+<insert op amp pic here>
+<align correctly>
+For Circuit 1 (right), we needed to build a unity gain inverting op amp circuit using (2) 68 kΩ resistors, a 10 kΩ potentiometer, and our 8 pin DIP Operating Amplifier Chip. Note: the voltage divider (Vc) needs to be connected to the positive voltage supply on the Model 1301A Power Supply for the tests to run correctly. 
+* Construction:  
+<steps to build based on picture>  
+Then we collected Vo and Vi data for data points from 0 volts to the saturation point (around 12.7 V). We then did the same procedure, but switched the supply on the trim pot to the negative voltage supply to make our input voltage negative and output positive. 
+<insert circuit 1 pic>
+<insert data>
+<insert graph>  
+
+## 2. Circuit 2  
+For Circuit 2, we needed to reconstruct our first circuit to build a moderate gain inverting op amp circuit using (1) 150 kΩ resistor, (1) 8.2 kΩ resistor, (1) 330 kΩ resistor, while still using the 10 kΩ potentiometer and the 8 pin DIP Op Amp Chip to perform similar testing procedures. 
+<insert pic of circuit>  
+<insert data>
+<graph?>
+* Construction:  
+
+
+## 3. Circuit 3  
+For Circuit 3, we needed to rebuild our circuit once more to construct a high gain inverting op amp circuit using (1) 270 kΩ resistor, (1) 1 kΩ resistor, (1) 1.5 MΩ resistor, and a 1 kΩ potentiometer. 
+
+<insert circuit 3>
+<insert data> 
+<graph??>  
+
+*Construction: 
+
+
+
+## 4.-6. Voltage Follower, Integrating Op Amp, Differentiating Op Amp
+Due to the amount of time consumed by Circuits 1-3, the professor and the TA constructed the circuits for parts 4,5, and 6 of this lab. 
+* For the Voltage Follower, the input and output voltage need to be the same at various DC inputs. During the demonstration, the professor also found the frequency limits for the 741 op amp by connecting the circuit to the frequency generator and producing a square wave. 
+* For the Integrating Op Amp, the professor used a 0.1 micro-F capacitor and a 4.7 kΩ resistor as we observed the input and output waves for sine, square, and triangle waves at 100 Hz. 
+* For the Differentiating Op Amp, the professor used the same configuration of steps as the Integrating Op Amp to find the output waves for sine, square, and triangle waves at 100 Hz.
 
 # Test Equipment
 1. Breadboard
