@@ -10,6 +10,15 @@ Both the unity gain and moderate gain Op Amps functioned as expected. The satura
 The professor and TA constructed a voltage follower, integrating op amp and differentiating op amp for the class to observe. These circuits performed as we expected. 
 
 # Materials
+* Resistors:
+** (2) 68 kΩ
+** (1) 150 kΩ
+** (1) 8.2 kΩ
+** (1) 330 kΩ
+** (1) 270 kΩ
+** (1)  1 kΩ
+** (1) 1.5 MΩ
+** (1) 
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
