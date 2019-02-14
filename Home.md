@@ -26,7 +26,11 @@ The professor and TA constructed a voltage follower, integrating op amp and diff
 
 # Assembly Procedures
 ## 1. Circuit 1  
- We were given the following diagram displaying the pinouts for the 8 pin DIP Operating Amplifier Chip we would use to guide us while building Circuit 1.  
+ We were given the following diagram displaying the pinouts for the 8 pin DIP Operating Amplifier Chip (right) we would use to guide us while building Circuit 1.  
+
+<a href="url"><img
+src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Dip%20chip.JPG" align="right" height="250"  ></a>  
+
 For Circuit 1 (below), we needed to build a unity gain inverting op amp circuit using (2) 68 kΩ resistors, a 10 kΩ potentiometer, and our 8 pin DIP Operating Amplifier Chip.  
 
 <a href="url"><img
