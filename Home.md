@@ -79,7 +79,7 @@ Due to the amount of time consumed by Circuits 1-3, the professor and the TA con
 4. Tektronix TDS 2012 
 
 # Test Procedures
-We measured the voltage input by placing the two wires connected to the multimeter in parallel with the resistor. Another multimeter was placed in the circuit to measure the voltage output.
+We measured the voltage input by placing the two wires connected to the multimeter in parallel with the resistor. Another multimeter was placed parallel in the circuit to measure the voltage output.
 
 
 # Test Results
