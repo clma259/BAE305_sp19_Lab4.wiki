@@ -40,18 +40,14 @@ Then we collected Vo and Vi data for data points from 0 volts to the saturation 
 For Circuit 2, we needed to reconstruct our first circuit to build a moderate gain inverting op amp circuit using (1) 150 kΩ resistor, (1) 8.2 kΩ resistor, (1) 330 kΩ resistor, while still using the 10 kΩ potentiometer and the 8 pin DIP Op Amp Chip to perform similar testing procedures. 
 
 <a href="url"><img
-src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/C1photo.JPG" align="right" height="350"  ></a>  
+src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/C2photo.JPG" align="right" height="350"  ></a>  
 
 
 ## 3. Circuit 3  
 For Circuit 3, we needed to rebuild our circuit once more to construct a high gain inverting op amp circuit using (1) 270 kΩ resistor, (1) 1 kΩ resistor, (1) 1.5 MΩ resistor, and a 1 kΩ potentiometer. 
 
-<insert circuit 3>
-<insert data> 
-<graph??>  
-
-*Construction: 
-
+<a href="url"><img
+src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/C2photo.JPG" align="right" height="350"  ></a>
 
 
 ## 4.-6. Voltage Follower, Integrating Op Amp, Differentiating Op Amp
