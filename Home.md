@@ -48,7 +48,7 @@ How did you test the system to get your results
   
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.23.55%20PM.png" align="center" height="450"  ></a>
 
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.24.06%20PM.png" align="center" height="350"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/part2graph.PNG" align="center" height="350"  ></a>
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Screen%20Shot%202019-02-13%20at%206.24.23%20PM.png" align="center" height="450"  ></a>
 
