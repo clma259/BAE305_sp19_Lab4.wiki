@@ -33,8 +33,15 @@ For Circuit 1 (below), we needed to build a unity gain inverting op amp circuit 
 src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/C1photo.JPG" align="center" height="250"  ></a>
 
 Note: the voltage divider (Vc) needs to be connected to the positive voltage supply on the Model 1301A Power Supply for the tests to run correctly. 
+
+<a href="url"><img
+src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/C1photo.JPG" align="center" height="250"  ></a>
   
-Then we collected Vo and Vi data for data points from 0 volts to the saturation point (around 12.7 V). We then did the same procedure, but switched the supply on the trim pot to the negative voltage supply to make our input voltage negative and output positive.   
+Then we collected Vo and Vi data for data points from 0 volts to the saturation point (around 12.7 V). To do this, we connected two Fluke Multimeters to our circuit by connecting one to the input voltage and the ground as the other was connected to the output voltage and grounded. 
+Note: as pictured, the alligator clamps on the Fluke Multimeter probes are much easier to collect data with then just the probes themselves. 
+We then used a small screwdriver to turn the potentiometer dial to change the resistance to affect the input and output voltages. Eventually the voltages on one of the multimeters will stop increasing due to reaching the saturation point. 
+Note: Although one multimeter reflects the saturation point, the other multimeter will continue to increase. This can lead to incorrect data collection. 
+We then did the same procedure, but switched the supply on the trim pot to the negative voltage supply to make our input voltage negative and output positive.   
 
 ## 2. Circuit 2  
 For Circuit 2, we needed to reconstruct our first circuit to build a moderate gain inverting op amp circuit using (1) 150 kΩ resistor, (1) 8.2 kΩ resistor, (1) 330 kΩ resistor, while still using the 10 kΩ potentiometer and the 8 pin DIP Op Amp Chip to perform similar testing procedures. 
