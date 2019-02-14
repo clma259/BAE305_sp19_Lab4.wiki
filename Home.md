@@ -21,7 +21,7 @@ The professor and TA constructed a voltage follower, integrating op amp and diff
 * Potentiometers:  
   * (1) 10 kΩ      
   * (1) 1 kΩ   
-* (1) - 8 pin DIP Operating Amplifier Chip
+* (1)  8 pin DIP Operating Amplifier Chip
 * Multiple Jumper Wires
 
 # Assembly Procedures
@@ -33,8 +33,7 @@ For Circuit 1 (right), we needed to build a unity gain inverting op amp circuit 
 src="file:///C:/Users/wrph2/Downloads/C1%20(1).pdf" align="right" height="350"  ></a>
 
 Note: the voltage divider (Vc) needs to be connected to the positive voltage supply on the Model 1301A Power Supply for the tests to run correctly. 
-* Construction:  
-<steps to build based on picture>  
+  
 Then we collected Vo and Vi data for data points from 0 volts to the saturation point (around 12.7 V). We then did the same procedure, but switched the supply on the trim pot to the negative voltage supply to make our input voltage negative and output positive.   
   
 
