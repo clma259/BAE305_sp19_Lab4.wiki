@@ -29,7 +29,7 @@ The professor and TA constructed a voltage follower, integrating op amp and diff
  We were given the following diagram displaying the pinouts for the 8 pin DIP Operating Amplifier Chip (right) we would use to guide us while building Circuit 1.  
 
 <a href="url"><img
-src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Dip%20chip%20rot.JPG" align="right" height="200"  ></a>  
+src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/Dip%20chip%20rot.JPG" align="center" height="200"  ></a>  
 
 For Circuit 1 (below), we needed to build a unity gain inverting op amp circuit using (2) 68 kΩ resistors, a 10 kΩ potentiometer, and our 8 pin DIP Operating Amplifier Chip.  
 
@@ -37,15 +37,17 @@ For Circuit 1 (below), we needed to build a unity gain inverting op amp circuit 
 src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/C1photo.JPG" align="center" height="250"  ></a>
 
 Note: the voltage divider (Vc) needs to be connected to the positive voltage supply on the Model 1301A Power Supply for the tests to run correctly. 
+  
+Then we collected Vo and Vi data for data points from 0 volts to the saturation point (around 12.7 V). To do this, we connected two Fluke Multimeters to our circuit by connecting one to the input voltage and the ground as the other was connected to the output voltage and grounded. 
 
 <a href="url"><img
 src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/dcpowerlab4.JPG" align="center" height="250"  ></a>
-  
-Then we collected Vo and Vi data for data points from 0 volts to the saturation point (around 12.7 V). To do this, we connected two Fluke Multimeters to our circuit by connecting one to the input voltage and the ground as the other was connected to the output voltage and grounded. 
+
+
 Note: as pictured, the alligator clamps on the Fluke Multimeter probes are much easier to collect data with then just the probes themselves. 
 We then used a small screwdriver to turn the potentiometer dial to change the resistance to affect the input and output voltages. Eventually the voltages on one of the multimeters will stop increasing due to reaching the saturation point. 
 Note: Although one multimeter reflects the saturation point, the other multimeter will continue to increase. This can lead to incorrect data collection. 
-We then did the same procedure, but switched the supply on the trim pot to the negative voltage supply to make our input voltage negative and output positive.   
+We then did the same procedure to collect another set of data points, but switched the supply on the trim pot to the negative voltage supply to make our input voltage negative and output positive.   
 
 ## 2. Circuit 2  
 For Circuit 2, we needed to reconstruct our first circuit to build a moderate gain inverting op amp circuit using (1) 150 kΩ resistor, (1) 8.2 kΩ resistor, (1) 330 kΩ resistor, while still using the 10 kΩ potentiometer and the 8 pin DIP Op Amp Chip to perform similar testing procedures. 
@@ -53,12 +55,15 @@ For Circuit 2, we needed to reconstruct our first circuit to build a moderate ga
 <a href="url"><img
 src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/C2photo.JPG" align="center" height="250"  ></a>  
 
+We repeated the process detailed above and obtained more data points with a positive input voltage and those with a negative input voltage. 
 
 ## 3. Circuit 3  
 For Circuit 3, we needed to rebuild our circuit once more to construct a high gain inverting op amp circuit using (1) 270 kΩ resistor, (1) 1 kΩ resistor, (1) 1.5 MΩ resistor, and a 1 kΩ potentiometer. 
 
 <a href="url"><img
-src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/C3photo.JPG" align="center" height="250"  ></a>
+src="https://github.com/clma259/BAE305_sp19_Lab4/blob/master/C3photo.JPG" align="center" height="250"  ></a>\
+
+We repeated the process detailed for Circuit 1 and obtained more data points with a positive input voltage and those with a negative input voltage. 
 
 
 ## 4.-6. Voltage Follower, Integrating Op Amp, Differentiating Op Amp
